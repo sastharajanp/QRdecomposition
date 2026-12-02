@@ -51,10 +51,9 @@ QR_Decomposition(a)
 ```
 
 ## Output
-```
+
 <img width="1468" height="763" alt="image" src="https://github.com/user-attachments/assets/1cd4615b-42d0-4c3a-bb08-91d9dbf9df4a" />
 <img width="1278" height="430" alt="image" src="https://github.com/user-attachments/assets/85b3f923-22ee-4237-9022-845716f8ed75" />
-```
 
 ## Result
 Thus the QR decomposition algorithm using the Gram-Schmidt process is written and verified the result.
